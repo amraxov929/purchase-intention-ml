@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satın Alma Niyeti Karar Destek Sistemi</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='stil.css') }}">
+</head>
+<body>
+<header>
+  <div class="kap">
+    <h1>Satın Alma Niyeti Karar Destek Sistemi</h1>
+    <p>E-ticaret oturum verilerinden ziyaretçinin satın alma yapıp yapmayacağını tahmin eder ve tahmini açıklar.</p>
+    <div id="modelBilgi" class="rozetler"></div>
+  </div>
+</header>
+
+<main class="kap izgara">
+  <section class="kart">
+    <h2>1. Oturum bilgileri</h2>
+    <div class="ornekler">
+      <span>Hızlı doldur:</span>
+      <button type="button" class="ikincil" data-ornek="alici">Örnek: alışveriş yapan oturum</button>
+      <button type="button" class="ikincil" data-ornek="gezgin">Örnek: yalnızca gezinen oturum</button>
+    </div>
+    <form id="form"></form>
+    <button id="tahminBtn" class="birincil">Tahmin et</button>
+    <p id="hata" class="hata"></p>
+  </section>
+
+  <section class="kart" id="sonucKart">
+    <h2>2. Tahmin sonucu</h2>
+    <div id="bos" class="bos">Formu doldurup <b>Tahmin et</b> düğmesine basın.</div>
+    <div id="sonuc" hidden>
+      <div id="mesaj" class="mesaj"></div>
+      <div class="cubuk"><div id="cubukDolu"></div></div>
+      <div class="cubukEtiket"><span>Satın almayacak</span><span>Satın alacak</span></div>
+      <table class="cikti">
+        <tr><th>predict()</th><td id="predict"></td></tr>
+        <tr><th>predict_proba()</th><td id="proba"></td></tr>
+      </table>
+      <h3>Tahmini etkileyen öznitelikler (SHAP)</h3>
+      <div id="katkilar"></div>
+      <p class="kucuk" id="olcekNot"></p>
+    </div>
+  </section>
+
+  <section class="kart genis">
+    <h2>3. Yapay zekâ raporu</h2>
+    <p class="kucuk">Rapor, tahmin ve SHAP açıklamasından bir dil modeliyle üretilir. Metni düzenleyip PDF olarak indirebilirsiniz.</p>
+    <div class="dugmeler">
+      <button id="raporBtn" class="birincil" disabled>AI raporu oluştur</button>
+      <button id="pdfBtn" class="ikincil" disabled>PDF indir</button>
+      <span id="raporKaynak" class="kucuk"></span>
+    </div>
+    <textarea id="rapor" rows="16" placeholder="Önce tahmin yapın, sonra AI raporu oluşturun..."></textarea>
+  </section>
+</main>
+<footer class="kap kucuk">Kastamonu Üniversitesi · Bilgisayar Mühendisliği · Makine Öğrenmesinin Temelleri · Ali Amrahov</footer>
+
+<script src="{{ url_for('static', filename='uygulama.js') }}"></script>
+</body>
+</html>

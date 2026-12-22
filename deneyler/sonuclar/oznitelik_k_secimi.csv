@@ -1,0 +1,16 @@
+﻿k,F1,SH,Eklenen öznitelik
+3,0.6369,0.0074,ProductRelated_Duration
+4,0.6517,0.0065,BounceRates
+5,0.6516,0.0062,ProductRelated
+6,0.65,0.0068,Administrative
+7,0.6599,0.0056,TrafficType
+8,0.668,0.0066,Month
+9,0.6654,0.0054,Administrative_Duration
+10,0.6689,0.007,Informational_Duration
+11,0.6675,0.0061,Informational
+12,0.6732,0.0054,VisitorType
+13,0.6706,0.0059,OperatingSystems
+14,0.6716,0.0072,SpecialDay
+15,0.6681,0.0067,Browser
+16,0.6698,0.0045,Weekend
+17,0.6703,0.0082,Region

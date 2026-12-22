@@ -1,0 +1,670 @@
+{
+  "senaryo": "secili",
+  "oznitelikler": [
+    "PageValues",
+    "ExitRates",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ProductRelated",
+    "Administrative",
+    "TrafficType",
+    "Month"
+  ],
+  "n": 12205,
+  "pozitif_orani": 0.15632937320770177,
+  "en_iyi_model": "RF",
+  "dis_tutma": {
+    "Lojistik Regresyon": {
+      "Doğruluk": 0.873,
+      "Duyarlılık": 0.8168,
+      "Özgüllük": 0.8834,
+      "Kesinlik": 0.5652,
+      "F1-skoru": 0.6681,
+      "AUC": 0.9251,
+      "Eğitim süresi (sn)": 0.3682
+    },
+    "k-En Yakın Komşu": {
+      "Doğruluk": 0.8247,
+      "Duyarlılık": 0.8325,
+      "Özgüllük": 0.8232,
+      "Kesinlik": 0.4663,
+      "F1-skoru": 0.5977,
+      "AUC": 0.9025,
+      "Eğitim süresi (sn)": 0.5697
+    },
+    "Destek Vektör Makinesi": {
+      "Doğruluk": 0.8537,
+      "Duyarlılık": 0.8586,
+      "Özgüllük": 0.8528,
+      "Kesinlik": 0.5198,
+      "F1-skoru": 0.6476,
+      "AUC": 0.922,
+      "Eğitim süresi (sn)": 43.0752
+    },
+    "Karar Ağacı": {
+      "Doğruluk": 0.8415,
+      "Duyarlılık": 0.8272,
+      "Özgüllük": 0.8441,
+      "Kesinlik": 0.4961,
+      "F1-skoru": 0.6202,
+      "AUC": 0.9045,
+      "Eğitim süresi (sn)": 0.2414
+    },
+    "Yapay Sinir Ağı (MLP)": {
+      "Doğruluk": 0.8591,
+      "Duyarlılık": 0.8691,
+      "Özgüllük": 0.8572,
+      "Kesinlik": 0.5304,
+      "F1-skoru": 0.6587,
+      "AUC": 0.9375,
+      "Eğitim süresi (sn)": 7.3037
+    },
+    "Rastgele Orman (Bagging)": {
+      "Doğruluk": 0.8918,
+      "Duyarlılık": 0.7539,
+      "Özgüllük": 0.9174,
+      "Kesinlik": 0.6288,
+      "F1-skoru": 0.6857,
+      "AUC": 0.9294,
+      "Eğitim süresi (sn)": 5.8262
+    },
+    "LightGBM (Boosting)": {
+      "Doğruluk": 0.8779,
+      "Duyarlılık": 0.7958,
+      "Özgüllük": 0.8932,
+      "Kesinlik": 0.5802,
+      "F1-skoru": 0.6711,
+      "AUC": 0.9333,
+      "Eğitim süresi (sn)": 1.0375
+    }
+  },
+  "kfold_ortalama": {
+    "Lojistik Regresyon": {
+      "Doğruluk": 0.8698,
+      "Duyarlılık": 0.8029,
+      "Özgüllük": 0.8822,
+      "Kesinlik": 0.5594,
+      "F1-skoru": 0.6588,
+      "AUC": 0.9193
+    },
+    "k-En Yakın Komşu": {
+      "Doğruluk": 0.8338,
+      "Duyarlılık": 0.8412,
+      "Özgüllük": 0.8325,
+      "Kesinlik": 0.4828,
+      "F1-skoru": 0.6132,
+      "AUC": 0.9039
+    },
+    "Destek Vektör Makinesi": {
+      "Doğruluk": 0.8516,
+      "Duyarlılık": 0.858,
+      "Özgüllük": 0.8504,
+      "Kesinlik": 0.5157,
+      "F1-skoru": 0.644,
+      "AUC": 0.92
+    },
+    "Karar Ağacı": {
+      "Doğruluk": 0.8547,
+      "Duyarlılık": 0.8171,
+      "Özgüllük": 0.8617,
+      "Kesinlik": 0.524,
+      "F1-skoru": 0.6378,
+      "AUC": 0.9104
+    },
+    "Yapay Sinir Ağı (MLP)": {
+      "Doğruluk": 0.8569,
+      "Duyarlılık": 0.8559,
+      "Özgüllük": 0.8571,
+      "Kesinlik": 0.5267,
+      "F1-skoru": 0.6518,
+      "AUC": 0.9334
+    },
+    "Rastgele Orman (Bagging)": {
+      "Doğruluk": 0.8909,
+      "Duyarlılık": 0.7437,
+      "Özgüllük": 0.9181,
+      "Kesinlik": 0.628,
+      "F1-skoru": 0.6807,
+      "AUC": 0.9312
+    },
+    "LightGBM (Boosting)": {
+      "Doğruluk": 0.8773,
+      "Duyarlılık": 0.8024,
+      "Özgüllük": 0.8911,
+      "Kesinlik": 0.578,
+      "F1-skoru": 0.6716,
+      "AUC": 0.9314
+    }
+  },
+  "kfold_sure": {
+    "LR": 0.5282113552093506,
+    "KNN": 0.5181141138076782,
+    "SVM": 211.90634329319,
+    "DT": 0.185011887550354,
+    "YSA": 19.30487310886383,
+    "RF": 9.72108633518219,
+    "LightGBM": 1.2587290287017823
+  },
+  "mcnemar": {
+    "dis_tutma": [
+      {
+        "Model A": "LR",
+        "Model B": "KNN",
+        "A doğru-B yanlış": 181,
+        "A yanlış-B doğru": 63,
+        "Ki-kare": 56.102,
+        "p": 6.879102601462859e-14,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "SVM",
+        "A doğru-B yanlış": 90,
+        "A yanlış-B doğru": 43,
+        "Ki-kare": 15.91,
+        "p": 6.643473609796127e-05,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "DT",
+        "A doğru-B yanlış": 146,
+        "A yanlış-B doğru": 69,
+        "Ki-kare": 26.865,
+        "p": 2.1816126852350777e-07,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 85,
+        "A yanlış-B doğru": 51,
+        "Ki-kare": 8.007,
+        "p": 0.004658778817409908,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "RF",
+        "A doğru-B yanlış": 56,
+        "A yanlış-B doğru": 102,
+        "Ki-kare": 12.816,
+        "p": 0.00034358397926842943,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 80,
+        "A yanlış-B doğru": 92,
+        "Ki-kare": 0.703,
+        "p": 0.40161402737063057,
+        "Anlamlı (α=0,05)": "Hayır",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "SVM",
+        "A doğru-B yanlış": 56,
+        "A yanlış-B doğru": 127,
+        "Ki-kare": 26.776,
+        "p": 2.2846227621813139e-07,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "DT",
+        "A doğru-B yanlış": 103,
+        "A yanlış-B doğru": 144,
+        "Ki-kare": 6.478,
+        "p": 0.010923422995323518,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 68,
+        "A yanlış-B doğru": 152,
+        "Ki-kare": 31.314,
+        "p": 2.195322478648785e-08,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "RF",
+        "A doğru-B yanlış": 39,
+        "A yanlış-B doğru": 203,
+        "Ki-kare": 109.789,
+        "p": 1.0898246619591797e-25,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 55,
+        "A yanlış-B doğru": 185,
+        "Ki-kare": 69.338,
+        "p": 8.297684138904606e-17,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "DT",
+        "A doğru-B yanlış": 114,
+        "A yanlış-B doğru": 84,
+        "Ki-kare": 4.247,
+        "p": 0.039308739953814745,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 32,
+        "A yanlış-B doğru": 45,
+        "Ki-kare": 1.87,
+        "p": 0.17146020606432338,
+        "Anlamlı (α=0,05)": "Hayır",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "RF",
+        "A doğru-B yanlış": 47,
+        "A yanlış-B doğru": 140,
+        "Ki-kare": 45.262,
+        "p": 1.723583677892231e-11,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 47,
+        "A yanlış-B doğru": 106,
+        "Ki-kare": 21.987,
+        "p": 2.745137649205738e-06,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "DT",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 83,
+        "A yanlış-B doğru": 126,
+        "Ki-kare": 8.44,
+        "p": 0.0036701762013752453,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "DT",
+        "Model B": "RF",
+        "A doğru-B yanlış": 42,
+        "A yanlış-B doğru": 165,
+        "Ki-kare": 71.903,
+        "p": 2.259963163437359e-17,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "DT",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 48,
+        "A yanlış-B doğru": 137,
+        "Ki-kare": 41.859,
+        "p": 9.807514652018911e-11,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "YSA",
+        "Model B": "RF",
+        "A doğru-B yanlış": 52,
+        "A yanlış-B doğru": 132,
+        "Ki-kare": 33.918,
+        "p": 5.747027644346867e-09,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "YSA",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 48,
+        "A yanlış-B doğru": 94,
+        "Ki-kare": 14.261,
+        "p": 0.00015916496817840138,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "RF",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 60,
+        "A yanlış-B doğru": 26,
+        "Ki-kare": 12.663,
+        "p": 0.00037300503570453,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      }
+    ],
+    "kfold": [
+      {
+        "Model A": "LR",
+        "Model B": "KNN",
+        "A doğru-B yanlış": 770,
+        "A yanlış-B doğru": 331,
+        "Ki-kare": 174.245,
+        "p": 8.750455746893587e-40,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "SVM",
+        "A doğru-B yanlış": 452,
+        "A yanlış-B doğru": 230,
+        "Ki-kare": 71.614,
+        "p": 2.6164430668012203e-17,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "DT",
+        "A doğru-B yanlış": 584,
+        "A yanlış-B doğru": 400,
+        "Ki-kare": 34.034,
+        "p": 5.417031217192187e-09,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 398,
+        "A yanlış-B doğru": 241,
+        "Ki-kare": 38.085,
+        "p": 6.774592746484766e-10,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "RF",
+        "A doğru-B yanlış": 267,
+        "A yanlış-B doğru": 524,
+        "Ki-kare": 82.852,
+        "p": 8.842888335176151e-20,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "LR",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 335,
+        "A yanlış-B doğru": 426,
+        "Ki-kare": 10.644,
+        "p": 0.0011043516591009027,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "SVM",
+        "A doğru-B yanlış": 319,
+        "A yanlış-B doğru": 536,
+        "Ki-kare": 54.568,
+        "p": 1.5012877734257066e-13,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "DT",
+        "A doğru-B yanlış": 464,
+        "A yanlış-B doğru": 719,
+        "Ki-kare": 54.536,
+        "p": 1.5263187322574646e-13,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 307,
+        "A yanlış-B doğru": 589,
+        "Ki-kare": 88.126,
+        "p": 6.141143368155573e-21,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "RF",
+        "A doğru-B yanlış": 238,
+        "A yanlış-B doğru": 934,
+        "Ki-kare": 412.137,
+        "p": 1.2556783093376868e-91,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "KNN",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 255,
+        "A yanlış-B doğru": 785,
+        "Ki-kare": 269.078,
+        "p": 1.8025259732359226e-60,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "DT",
+        "A doğru-B yanlış": 366,
+        "A yanlış-B doğru": 404,
+        "Ki-kare": 1.778,
+        "p": 0.18240469044412178,
+        "Anlamlı (α=0,05)": "Hayır",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 103,
+        "A yanlış-B doğru": 168,
+        "Ki-kare": 15.114,
+        "p": 0.00010118895403811805,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "RF",
+        "A doğru-B yanlış": 251,
+        "A yanlış-B doğru": 730,
+        "Ki-kare": 232.909,
+        "p": 1.3832315673884102e-52,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "SVM",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 181,
+        "A yanlış-B doğru": 494,
+        "Ki-kare": 144.213,
+        "p": 3.1911626648652826e-33,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "DT",
+        "Model B": "YSA",
+        "A doğru-B yanlış": 384,
+        "A yanlış-B doğru": 411,
+        "Ki-kare": 0.85,
+        "p": 0.35646339225825674,
+        "Anlamlı (α=0,05)": "Hayır",
+        "Anlamlı (Bonferroni α=0,05/21)": "Hayır"
+      },
+      {
+        "Model A": "DT",
+        "Model B": "RF",
+        "A doğru-B yanlış": 278,
+        "A yanlış-B doğru": 719,
+        "Ki-kare": 194.183,
+        "p": 3.8852776874805364e-44,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "DT",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 267,
+        "A yanlış-B doğru": 542,
+        "Ki-kare": 92.801,
+        "p": 5.782625418910879e-22,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "YSA",
+        "Model B": "RF",
+        "A doğru-B yanlış": 252,
+        "A yanlış-B doğru": 666,
+        "Ki-kare": 185.805,
+        "p": 2.6185396711969775e-42,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "YSA",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 195,
+        "A yanlış-B doğru": 443,
+        "Ki-kare": 95.625,
+        "p": 1.3881450454373124e-22,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      },
+      {
+        "Model A": "RF",
+        "Model B": "LightGBM",
+        "A doğru-B yanlış": 325,
+        "A yanlış-B doğru": 159,
+        "Ki-kare": 56.25,
+        "p": 6.381783345821795e-14,
+        "Anlamlı (α=0,05)": "Evet",
+        "Anlamlı (Bonferroni α=0,05/21)": "Evet"
+      }
+    ]
+  },
+  "ablasyon": [
+    {
+      "Varyant": "Tam model (referans)",
+      "Öznitelik sayısı": 8,
+      "Doğruluk": 0.8909,
+      "Duyarlılık": 0.7437,
+      "Özgüllük": 0.9181,
+      "F1-skoru": 0.6807,
+      "AUC": 0.9312,
+      "F1 std": 0.018,
+      "ΔF1": 0.0,
+      "ΔAUC": 0.0
+    },
+    {
+      "Varyant": "Sınıf dengeleme (aşırı örnekleme) yok",
+      "Öznitelik sayısı": 8,
+      "Doğruluk": 0.9029,
+      "Duyarlılık": 0.575,
+      "Özgüllük": 0.9637,
+      "F1-skoru": 0.6494,
+      "AUC": 0.9312,
+      "F1 std": 0.0224,
+      "ΔF1": -0.0313,
+      "ΔAUC": 0.0
+    },
+    {
+      "Varyant": "− Sayfa değeri (PageValues)",
+      "Öznitelik sayısı": 7,
+      "Doğruluk": 0.8074,
+      "Duyarlılık": 0.3711,
+      "Özgüllük": 0.8882,
+      "F1-skoru": 0.3755,
+      "AUC": 0.7691,
+      "F1 std": 0.0219,
+      "ΔF1": -0.3052,
+      "ΔAUC": -0.1621
+    },
+    {
+      "Varyant": "− Sayfa sayıları ve süreleri",
+      "Öznitelik sayısı": 5,
+      "Doğruluk": 0.8705,
+      "Duyarlılık": 0.7537,
+      "Özgüllük": 0.8921,
+      "F1-skoru": 0.6454,
+      "AUC": 0.9145,
+      "F1 std": 0.0227,
+      "ΔF1": -0.0353,
+      "ΔAUC": -0.0167
+    },
+    {
+      "Varyant": "− Hemen çıkma / çıkış oranları",
+      "Öznitelik sayısı": 6,
+      "Doğruluk": 0.8807,
+      "Duyarlılık": 0.7689,
+      "Özgüllük": 0.9014,
+      "F1-skoru": 0.6685,
+      "AUC": 0.9249,
+      "F1 std": 0.0183,
+      "ΔF1": -0.0122,
+      "ΔAUC": -0.0063
+    },
+    {
+      "Varyant": "− Zaman bilgisi (ay, özel gün, hafta sonu)",
+      "Öznitelik sayısı": 7,
+      "Doğruluk": 0.8866,
+      "Duyarlılık": 0.7264,
+      "Özgüllük": 0.9163,
+      "F1-skoru": 0.6673,
+      "AUC": 0.9069,
+      "F1 std": 0.0249,
+      "ΔF1": -0.0135,
+      "ΔAUC": -0.0243
+    },
+    {
+      "Varyant": "− Teknik bilgiler (OS, tarayıcı, bölge, trafik)",
+      "Öznitelik sayısı": 7,
+      "Doğruluk": 0.8884,
+      "Duyarlılık": 0.7139,
+      "Özgüllük": 0.9208,
+      "F1-skoru": 0.6669,
+      "AUC": 0.9271,
+      "F1 std": 0.0193,
+      "ΔF1": -0.0138,
+      "ΔAUC": -0.0041
+    }
+  ],
+  "shap_onem": {
+    "PageValues": 0.2566,
+    "Month": 0.0966,
+    "TrafficType": 0.0428,
+    "ExitRates": 0.0419,
+    "ProductRelated_Duration": 0.0282,
+    "BounceRates": 0.0276,
+    "Administrative": 0.024,
+    "ProductRelated": 0.0235
+  }
+}

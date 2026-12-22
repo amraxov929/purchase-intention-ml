@@ -1,0 +1,44 @@
+{
+  "yontem": "Karşılıklı bilgi sıralaması + 5-kat iç CV (LightGBM, F1) + 1-SH kuralı",
+  "mi": {
+    "PageValues": 0.16456,
+    "ExitRates": 0.0391,
+    "ProductRelated_Duration": 0.03243,
+    "BounceRates": 0.0194,
+    "ProductRelated": 0.0193,
+    "Administrative": 0.01639,
+    "TrafficType": 0.01545,
+    "Month": 0.01509,
+    "Administrative_Duration": 0.01195,
+    "Informational_Duration": 0.00515,
+    "Informational": 0.00466,
+    "VisitorType": 0.00415,
+    "OperatingSystems": 0.00324,
+    "SpecialDay": 0.00271,
+    "Browser": 0.0016,
+    "Weekend": 0.00038,
+    "Region": 0.00034
+  },
+  "k": 8,
+  "secilen": [
+    "PageValues",
+    "ExitRates",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ProductRelated",
+    "Administrative",
+    "TrafficType",
+    "Month"
+  ],
+  "elenen": [
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "SpecialDay",
+    "VisitorType",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "Weekend"
+  ]
+}

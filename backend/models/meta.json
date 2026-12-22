@@ -1,0 +1,158 @@
+{
+  "model": "RF",
+  "model_uzun": "Rastgele Orman (Bagging)",
+  "senaryo": "secili",
+  "oznitelikler": [
+    "PageValues",
+    "ExitRates",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ProductRelated",
+    "Administrative",
+    "TrafficType",
+    "Month"
+  ],
+  "alanlar": [
+    {
+      "ad": "PageValues",
+      "etiket": "Sayfa değeri",
+      "tur": "sayi",
+      "min": 0.0,
+      "max": 361.7637419,
+      "varsayilan": 0.0,
+      "adim": 0.1
+    },
+    {
+      "ad": "ExitRates",
+      "etiket": "Çıkış oranı",
+      "tur": "sayi",
+      "min": 0.0,
+      "max": 0.2,
+      "varsayilan": 0.025,
+      "adim": 0.0001
+    },
+    {
+      "ad": "ProductRelated_Duration",
+      "etiket": "Ürün sayfası süresi (sn)",
+      "tur": "sayi",
+      "min": 0.0,
+      "max": 63973.52223,
+      "varsayilan": 608.9429,
+      "adim": 0.1
+    },
+    {
+      "ad": "BounceRates",
+      "etiket": "Hemen çıkma oranı",
+      "tur": "sayi",
+      "min": 0.0,
+      "max": 0.2,
+      "varsayilan": 0.0029,
+      "adim": 0.0001
+    },
+    {
+      "ad": "ProductRelated",
+      "etiket": "Ürün sayfası sayısı",
+      "tur": "sayi",
+      "min": 0.0,
+      "max": 705.0,
+      "varsayilan": 18.0,
+      "adim": 1
+    },
+    {
+      "ad": "Administrative",
+      "etiket": "Yönetimsel sayfa sayısı",
+      "tur": "sayi",
+      "min": 0.0,
+      "max": 27.0,
+      "varsayilan": 1.0,
+      "adim": 1
+    },
+    {
+      "ad": "TrafficType",
+      "etiket": "Trafik kaynağı kodu",
+      "tur": "secim",
+      "secenekler": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "varsayilan": "2"
+    },
+    {
+      "ad": "Month",
+      "etiket": "Ay",
+      "tur": "secim",
+      "secenekler": [
+        "Feb",
+        "Mar",
+        "May",
+        "June",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "varsayilan": "May"
+    }
+  ],
+  "ornekler": {
+    "alici": {
+      "PageValues": 36.66178288,
+      "ExitRates": 0.04,
+      "ProductRelated_Duration": 106.8,
+      "BounceRates": 0.0,
+      "ProductRelated": 4,
+      "Administrative": 1,
+      "TrafficType": "5",
+      "Month": "Oct"
+    },
+    "gezgin": {
+      "PageValues": 0.0,
+      "ExitRates": 0.007722385,
+      "ProductRelated_Duration": 3037.499952,
+      "BounceRates": 0.002150538,
+      "ProductRelated": 87,
+      "Administrative": 11,
+      "TrafficType": "1",
+      "Month": "Mar"
+    }
+  },
+  "kfold": {
+    "Doğruluk": 0.8909,
+    "Duyarlılık": 0.7437,
+    "Özgüllük": 0.9181,
+    "Kesinlik": 0.628,
+    "F1-skoru": 0.6807,
+    "AUC": 0.9312
+  },
+  "dis_tutma": {
+    "Doğruluk": 0.8918,
+    "Duyarlılık": 0.7539,
+    "Özgüllük": 0.9174,
+    "Kesinlik": 0.6288,
+    "F1-skoru": 0.6857,
+    "AUC": 0.9294,
+    "Eğitim süresi (sn)": 5.8262
+  },
+  "pozitif_orani": 0.15632937320770177,
+  "n": 12205
+}
